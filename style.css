@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+.notice {
+    font-size: 16px;
+}
+
+.notice span {
+    text-decoration: underline;
+}
+
+.cart li:hover {
+    text-decoration: underline;
+}
+
+/* section */
+.container h3 {
+    font-size: 70px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container {
+    /* padding-right: -100px; */
+    padding-top: 20px;
+    
+}
+
+.container .collect {
+    /* margin-left: 300px; */
+}
+
+.wardrobe {
+    /* margin-bottom: 50px; */
+    text-align: center;
+
+}
+
+/* scrolling */
+.butt {
+    min-width: 100vw;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    height: 10vh;
+
+}
+
+.tech {
+    min-width: 150px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* carousel */
+.image1 img {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.image1 {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.dope {
+    width: 100%;
+    height: 28vh;
+    background-color: #d0cdc8;
+
+
+
+}
+
+.last li {
+   list-style-type: none;
+}
+
+.last h5 {
+    /* margin-left: 30px; */
+}
+
+.last  li:hover {
+    text-decoration: underline;
+
+}
+
+.last h5{
+    margin-left: 30px;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px) {
+    .notice {
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    .login {
+        display: none;
+    }
+
+    .wardrobe {
+        display: block;
+    }
+
+    .container h3 {
+        font-size: 30px;
+        align-self: center;
+
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .container .collect {
+        margin-left: 10px;
+    }
+
+    .Features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dope {
+        padding: 20px;
+
+
+    }
+
+    .dope small br {
+        display: none;
+        font-size: 10px;
+        height: 38vh;
+
+    }
+
+    .last {
+        /* flex-direction: column; */
+        /* align-items: center;
+        justify-content: center; */
+        
+    }
+
+    .icon{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+        /* margin-bottom: 40px; */
+    }
+
+    .ward{
+    justify-self: center;
+    align-items: center;
+    margin-right: 0px;
+    }
+
+    
+
+
+    
+}
